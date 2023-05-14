@@ -48,3 +48,22 @@ Op de website zijn er veel afbeeldingen te zien. Op dit moment is een groot deel
 
 ***
 
+## Total Blocking Time (TBT)
+
+### Wat is Total Blocking Time en waarom is het belangrijk?
+
+* Total Blocking Time (TBT) meet hoe lang het duurt voordat de browser van een gebruiker kan reageren op interacties met een webpagina. Dit betekent dat het de tijd meet die nodig is om te reageren op gebruikersacties, zoals het klikken op een knop of het invullen van een formulier.
+* TBT is belangrijk omdat het de gebruikerservaring direct beïnvloedt. Als de TBT te lang is, kan dit resulteren in een trage, wat de gebruiker kan frustreren en leiden tot een vervelende ervaring op de website. 
+* Om de TBT te verbeteren, kunnen webontwikkelaars verschillende tactieken toepassen, zoals het minimaliseren van de hoeveelheid JavaScript op de pagina, het optimaliseren van de serverresponstijd en het verminderen van de tijd die nodig is om scripts uit te voeren.
+
+### Conclusie TBT Freelancers United:
+
+De TBT van Freelancers United is 160ms - Het is niet heel slecht maar ook niet goed. Er is ruimte voor verbetering. 
+
+De website van Freelancers United is gemaakt met Wordpress. Je zou dit kunnen oplossen door ongebruikte plug-ins op wordpress uit te zetten. Er stond ook iets over Delay JavaScript Execution bij. Dit zorgt ervoor dat de JavaScript uit te stellen tot de gebruiker er gebruik van wilt maken. 
+
+<img width="1792" alt="Screenshot 2023-05-14 at 8 29 59 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/9ac3de1e-e33f-44ca-a0fd-566c855568af">
+
+<img width="1792" alt="Screenshot 2023-05-14 at 8 32 19 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/32e20287-8fd1-44fb-9f28-1ea39e7f0f06">
+
+
