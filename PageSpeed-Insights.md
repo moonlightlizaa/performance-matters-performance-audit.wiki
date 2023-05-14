@@ -25,6 +25,18 @@ De FCP van Freelancers United duurt **0.8s** - Dat is op dit moment nog goed en 
 
 ***
 
+##  Cumulative Layout Shift (CLS)
+
+### Wat is Cumulative Layout Shift en waarom is het belangrijk?
+
+* CLS meet de visuele stabiliteit van een webpagina door de cumulatieve verspringing van de inhoud te meten.
+* CLS-problemen kunnen worden veroorzaakt door ongeoptimaliseerde afbeeldingen, video's, advertenties of andere dynamische inhoud.
+* Webontwikkelaars kunnen CLS-problemen oplossen door vaste afmetingen in te stellen en ruimte voor dynamische inhoud te reserveren.
+
+### Conclusie CLS Freelancers United:
+
+Deze is perfect!
+
 ## Largest Contentful Paint (LCP)
 
 ### Wat is Largest Contentful Paint en waarom is het belangrijk?
