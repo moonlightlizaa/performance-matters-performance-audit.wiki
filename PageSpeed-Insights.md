@@ -20,7 +20,7 @@ Ik heb als eerste een PageSpeed Insights test uitgevoerd! Deze kan je [hier](htt
 
 ### Conclusie FCP Freelancers United:
 
-De FCP van Freelancers United duurt 0.8s - Dat is op dit moment nog goed en onder 2 seconden. 
+De FCP van Freelancers United duurt **0.8s** - Dat is op dit moment nog goed en onder 2 seconden. 
 
 
 ***
@@ -32,12 +32,11 @@ De FCP van Freelancers United duurt 0.8s - Dat is op dit moment nog goed en onde
 * Largest Contentful Paint (LCP) meet hoe lang het duurt voordat het grootste visuele element op een webpagina wordt geladen en weergegeven aan de gebruiker.
 * LCP is belangrijk omdat het de perceptie van de laadtijd van de pagina door de gebruiker beïnvloedt en een belangrijke rol speelt in de algehele laadtijd van de pagina.
 * Het doel is om een zo kort mogelijke LCP-tijd te hebben om de gebruikerservaring te verbeteren.
-* Een LCP-tijd van minder dan 2,5 seconden wordt als goed beschouwd.
-* Om de LCP-tijd te verbeteren, moeten webontwikkelaars de grootste visuele elementen optimaliseren en de serverreactietijd verminderen.
+* Om de LCP-tijd te verbeteren, moeten webontwikkelaars de grootste visuele elementen (afbeeldingen) optimaliseren en de serverreactietijd verminderen.
 
 ### Conclusie LCP Freelancers United:
 
-Zoals je kan zien is de LCP van Freelancers United 2.6s - Dat is te lang! Je zou dit kunnen verbeteren door:
+Zoals je kan zien is de LCP van Freelancers United **2.6s** - Dat is te lang! Je zou dit kunnen verbeteren door:
 
 * De afbeeldingen te optimaliseren:
 Op de website zijn er veel afbeeldingen te zien. Op dit moment is een groot deel hiervan jpg of png. Je zou dit kunnen oplossen door de afbeeldingen om te zetten naar WEBP. Toen ik pas was begonnen bij Freelancers United had ik deze test al uitgevoerd en een groot deel van de afbeeldingen al veranderd naar WEBP.
@@ -58,7 +57,7 @@ Op de website zijn er veel afbeeldingen te zien. Op dit moment is een groot deel
 
 ### Conclusie TBT Freelancers United:
 
-De TBT van Freelancers United is 160ms - Het is niet heel slecht maar ook niet goed. Er is ruimte voor verbetering. 
+De TBT van Freelancers United is **160ms** - Het is niet heel slecht maar ook niet goed. Er is ruimte voor verbetering. 
 
 De website van Freelancers United is gemaakt met Wordpress. Je zou dit kunnen oplossen door ongebruikte plug-ins op wordpress uit te zetten. Er stond ook iets over Delay JavaScript Execution bij. Dit zorgt ervoor dat de JavaScript uit te stellen tot de gebruiker er gebruik van wilt maken. 
 
