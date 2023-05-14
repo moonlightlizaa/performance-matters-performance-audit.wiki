@@ -2,4 +2,49 @@
 
 Ik heb als eerste een PageSpeed Insights test uitgevoerd! Deze kan je [hier](https://pagespeed.web.dev/analysis/https-www-freelancersunited-nl/10pbsg6xwh?form_factor=desktop) bekijken. 🌷
 
+<img width="1792" alt="Screenshot 2023-05-14 at 7 57 39 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/a0be137e-a48a-41d4-93b6-babafb2e08e8">
+
 <img width="1792" alt="Screenshot 2023-05-14 at 7 54 26 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/5660c0db-24f4-44f6-8e9d-41fa372ecbaa">
+
+
+***
+
+## First Contentful Paint (FCP)
+
+### Wat is First Contentful Paint en waarom is het belangrijk?
+
+* First Contentful Paint (FCP) is een metrische statistiek die meet hoe lang het duurt voordat het eerste visuele element op een webpagina wordt geladen en weergegeven aan de gebruiker.
+* FCP is belangrijk omdat het een belangrijk onderdeel is van de algehele laadsnelheid van de pagina en een grote impact kan hebben op de gebruikerservaring.
+* Het doel is om een zo kort mogelijke FCP-tijd te hebben om de gebruikerservaring te verbeteren en de kans te vergroten dat de bezoeker langer op de website blijft.
+* Over het algemeen wordt een FCP-tijd van minder dan 2 seconden als goed beschouwd.
+
+### Conclusie FCP Freelancers United:
+
+De FCP van Freelancers United duurt 0.8s - Dat is op dit moment nog goed en onder 2 seconden. 
+
+
+***
+
+## Largest Contentful Paint (LCP)
+
+### Wat is Largest Contentful Paint en waarom is het belangrijk?
+
+* Largest Contentful Paint (LCP) meet hoe lang het duurt voordat het grootste visuele element op een webpagina wordt geladen en weergegeven aan de gebruiker.
+* LCP is belangrijk omdat het de perceptie van de laadtijd van de pagina door de gebruiker beïnvloedt en een belangrijke rol speelt in de algehele laadtijd van de pagina.
+* Het doel is om een zo kort mogelijke LCP-tijd te hebben om de gebruikerservaring te verbeteren.
+* Een LCP-tijd van minder dan 2,5 seconden wordt als goed beschouwd.
+* Om de LCP-tijd te verbeteren, moeten webontwikkelaars de grootste visuele elementen optimaliseren en de serverreactietijd verminderen.
+
+### Conclusie LCP Freelancers United:
+
+Zoals je kan zien is de LCP van Freelancers United 2.6s - Dat is te lang! Je zou dit kunnen verbeteren door:
+
+* De afbeeldingen te optimaliseren:
+Op de website zijn er veel afbeeldingen te zien. Op dit moment is een groot deel hiervan jpg of png. Je zou dit kunnen oplossen door de afbeeldingen om te zetten naar WEBP. Toen ik pas was begonnen bij Freelancers United had ik deze test al uitgevoerd en een groot deel van de afbeeldingen al veranderd naar WEBP.
+
+<img width="1792" alt="Screenshot 2023-05-14 at 8 18 10 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/67b93acc-271a-4682-a68e-40c127bedeff">
+<img width="1792" alt="Screenshot 2023-05-14 at 8 18 32 PM" src="https://github.com/moonlightlizaa/performance-matters-performance-audit/assets/106411511/ed53533a-22de-4e41-a14d-4299dc21359c">
+
+
+***
+
