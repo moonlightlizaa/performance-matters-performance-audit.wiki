@@ -37,6 +37,8 @@ De FCP van Freelancers United duurt **0.8s** - Dat is op dit moment nog goed en 
 
 Deze is perfect!
 
+***
+
 ## Largest Contentful Paint (LCP)
 
 ### Wat is Largest Contentful Paint en waarom is het belangrijk?
